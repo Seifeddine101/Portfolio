@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Quiz</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="accueil.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+           
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+    </nav>
+
+    <main>
+       <form id="quizForm">
+            <fieldset>
+                <legend>1. Les Etats Unis est composé par  </legend>
+                <label><input type="radio" name="q1" value="wrong"> 49 Etats</label><br>
+                <label><input type="radio" name="q1" value="wrong"> 48 Etats</label><br>
+                <label><input type="radio" name="q1" id="Question1" value="correct"> 50 Etats</label><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Quel est pays n'appartient pas à la Scandinavie ?</legend>
+                <label><input type="radio" name="q2" value="wrong"> Suéde</label><br>
+                <label><input type="radio" name="q2" value="correct"> Finlande</label><br>
+                <label><input type="radio" name="q2" value="wrong"> Danemark</label><br>
+                <label><input type="radio" name="q2" value="wrong"> Norvége</label>
+
+          
+                
+            </fieldset>
+             <fieldset>
+                <legend>3. Quel est la capatile du brésil  </legend>
+                <label><input type="radio" name="q3" value="correct"> Brasília</label><br>
+                <label><input type="radio" name="q3" value="wrong"> Sao paulo</label><br>
+                <label><input type="radio" name="q3" value="wrong"> Rio de janeiro</label><br>
+                
+            </fieldset>
+            <fieldset>
+                <legend>4. Lequel de ces pays a la plus grande population au monde ?</legend>
+                <label><input type="radio" name="q4" value="wrong"> Chine</label><br>
+                <label><input type="radio" name="q4" value="correct"> Inde</label><br>
+                <label><input type="radio" name="q4" value="wrong"> États-Unis</label>
+            </fieldset>
+            
+            <fieldset>
+                <legend>5. Quel est le plus petit pays du monde en superficie ?</legend>
+                <label><input type="radio" name="q5" value="wrong"> Monaco</label><br>
+                <label><input type="radio" name="q5" value="correct"> Le Vatican</label><br>
+                <label><input type="radio" name="q5" value="wrong"> Malte</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>6. Quelle est la monnaie officielle de la Russie ?</legend>
+                <label><input type="radio" name="q6" value="wrong"> Euro</label><br>
+                <label><input type="radio" name="q6" value="wrong"> Dollar</label><br>
+                <label><input type="radio" name="q6" value="correct"> Rouble</label><br>
+                <label><input type="radio" name="q6" value="wrong"> Livre Sterling</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>7. Sur quel(s) continent(s) se trouve la Turquie ?</legend>
+                <label><input type="radio" name="q7" value="correct"> À la fois en Asie et en Europe</label><br>
+                <label><input type="radio" name="q7" value="wrong"> Uniquement en Asie</label><br>
+                <label><input type="radio" name="q7" value="wrong"> Uniquement en Europe</label><br>
+                
+            
+            </fieldset>
+            <fieldset>
+                <legend>8. Quel est le pays le plus riche du monde (par habitant) ?</legend>
+                <label><input type="radio" name="q8" value="correct"> Luxembourg</label><br>
+                <label><input type="radio" name="q8" value="wrong"> États-Unis</label><br>
+                <label><input type="radio" name="q8" value="wrong"> Suisse</label><br>
+                <label><input type="radio" name="q8" value="wrong"> Allemagne</label>
+            </fieldset>
+            <fieldset>
+                <legend>9. Quel pays possède la plus longue ligne de côte au monde ?</legend>
+                <label><input type="radio" name="q9" value="wrong"> Australie</label><br>
+                <label><input type="radio" name="q9" value="correct"> Canada</label><br>
+                <label><input type="radio" name="q9" value="wrong"> Russie</label><br>
+                <label><input type="radio" name="q9" value="wrong"> Argentine</label>
+                
+
+            </fieldset>
+            <fieldset>
+                <legend>10. À quel pays appartient l'île de la Sardaigne ?</legend>
+                <label><input type="radio" name="q10" value="wrong"> France</label><br>
+                <label><input type="radio" name="q10" value="correct"> Italie</label><br>
+                <label><input type="radio" name="q10" value="wrong"> Espagne</label>
+            </fieldset>
+
+            <button type="button" onclick="calculerNote()">Valider mes réponses</button>
+            <button type="reset">Effacer</button>
+            <div id="zoneResultat"></div>
+          
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 - Réalisé par Seifeddine Mechichi</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>

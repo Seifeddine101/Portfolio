@@ -1,0 +1,130 @@
+/* 1. Mise en page globale */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Gris très clair pour le fond */
+    color: #333;
+}
+
+/* 2. En-tête (Header) */
+header {
+    background-color: #004a99; /* Bleu foncé (style IIT) */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 3. Menu de Navigation */
+nav {
+    background-color: #0c6313;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; /* Aligne les liens horizontalement */
+    justify-content: center;
+    flex-wrap: wrap; /* Permet au menu de revenir à la ligne sur mobile */
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none; /* Enlève le soulignement */
+}
+
+nav ul li a:hover {
+    background-color: #004a99; /* Change de couleur au survol */
+}
+
+/* 4. Contenu Principal (Main) */
+main {
+    max-width: 900px;
+    margin: 20px auto; /* Centre le contenu */
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px; /* Arrondit les coins */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Ajoute une petite ombre */
+}
+
+/* 5. Sections et Titres */
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #004a99;
+    border-bottom: 2px solid #004a99;
+    padding-bottom: 10px;
+}
+
+/* 6. Formulaires (Quiz et Contact) */
+fieldset {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    padding: 15px;
+}
+
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* Évite que l'input dépasse */
+}
+
+button {
+    background-color: #004a99;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #003366;
+}
+
+/* 7. Images et Galeries */
+img {
+    max-width: 100%; /* L'image ne dépasse jamais de la page */
+    height: auto;
+    border-radius: 5px;
+}
+
+.galerie-images, .galerie-sport, .galerie-manga {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.photo-mini, .pp, .mm {
+    width: 200px;
+    height: 150px;
+    object-fit: cover; /* Recadre l'image pour qu'elle tienne dans le cadre */
+    border: 2px solid #ddd;
+}
+
+/* 8. Zone de résultat du Quiz */
+#zoneResultat {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e7f3fe;
+    border-left: 6px solid #004a99;
+}
+
+/* 9. Pied de page (Footer) */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
